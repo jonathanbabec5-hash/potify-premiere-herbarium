@@ -4,9 +4,11 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| An art explorer | [Inspect collection metadata](metadata/collection.json) | Explore the source records for the 25 designs. |
+| An art explorer | [View design 01](public/art/01.jpg) | [Browse all 25 numbered designs](public/art/) or [inspect their metadata](metadata/collection.json). |
 | A reader or listener | [Open the free edition](https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition) | Find the book and Grow Room recording. |
 | A prospective recipient | [Check the premiere page](https://potify-first-cycle.wile-e-coyot.chatgpt.site/premiere/) | Review current information; the last verified claim state was paused. |
+
+<a href="public/art/01.jpg"><img src="public/art/01.jpg" alt="Open First Cycle premiere design 01 at full size" width="220"></a>
 
 [Complete repository directory tree](docs/DIRECTORY.md)
 
